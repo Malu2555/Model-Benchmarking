@@ -1,0 +1,18 @@
+{
+    "cSpell.words": [
+        "elasticnet",
+        "GELU",
+        "Gini",
+        "lbfgs",
+        "liblinear",
+        "logloss",
+        "MNIST",
+        "multiclass",
+        "preds",
+        "proba",
+        "regularizers",
+        "SCIKIT",
+        "Sklearn"
+    ],
+    "python-envs.defaultEnvManager": "ms-python.python:system"
+}
